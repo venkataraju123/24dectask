@@ -1,0 +1,35 @@
+/* *{
+    margin:0px;
+    padding:0px;
+} */
+
+.cointainer{
+    /* border:2px solid red; */
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    position: relative;
+    top:100px;
+    left:90px;
+    background-color: white;
+
+
+}
+.child{
+    /* border:2px solid green; */
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+background-color:yellow;
+    position: relative;
+    top:23px;
+    left:23px;
+
+}
+.cointainer-2{
+    /* border:2px solid orange; */
+    height: 300px;
+    width: 400px;
+    background-color: green;
+
+}
